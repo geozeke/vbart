@@ -459,7 +459,7 @@ wheels = [
 
 [[package]]
 name = "vbart"
-version = "0.4.6"
+version = "0.4.7"
 source = { editable = "." }
 dependencies = [
     { name = "docker" },

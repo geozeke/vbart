@@ -4,6 +4,26 @@ All notable changes to vbart are documented here. The format is based
 on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this
 project versions follow [PEP 440](https://peps.python.org/pep-0440/).
 
+## [0.4.7] - 2026-12-19
+
+[Compare with 0.4.6](https://github.com/geozeke/vbart/compare/v0.4.6...v0.4.7)
+
+### Deployment & Operations
+
+- Upgrade uv tooling to v0.14 ([1e60a1c](https://github.com/geozeke/vbart/commit/1e60a1cec46515883f69583114a5ec3af86f29e0))
+
+### Dependencies
+
+- *(deps-dev)* Bump ruff ([fd7e6c3](https://github.com/geozeke/vbart/commit/fd7e6c3b4d7ff1c0406ae542bd78d16d14be1a15))
+- *(deps-dev)* Bump the python-dependencies group with 2 updates ([15f0f2a](https://github.com/geozeke/vbart/commit/15f0f2a15e419cd9685511b99505b86f5a049681))
+- *(deps-dev)* Bump types-docker from 7.2.0.20261102 to 7.2.0.20261122 ([3208395](https://github.com/geozeke/vbart/commit/320839576666685d640c4aa75c486f7ba847c55b))
+- *(deps)* Bump astral-sh/setup-uv from 10.3.3 to 10.4.0 ([ed39620](https://github.com/geozeke/vbart/commit/ed396201d110bdf4a27c0b2d659252d609f22f32))
+- *(deps-dev)* Bump pyrefly ([86bf0b5](https://github.com/geozeke/vbart/commit/86bf0b553945aee1c1c5a4397d977378c73b9380))
+- *(deps-dev)* Bump pyrefly ([a46857d](https://github.com/geozeke/vbart/commit/a46857dd1d45eb71fa0f9ba18c21937b36a35a76))
+- *(deps-dev)* Bump types-docker from 7.2.0.20261122 to 7.2.0.20261204 ([bf9dbd0](https://github.com/geozeke/vbart/commit/bf9dbd009dc9943c4e928867e90c3ca70c6e1bd4))
+- *(deps)* Bump astral-sh/setup-uv from 10.4.0 to 10.4.2 ([5b6b5e4](https://github.com/geozeke/vbart/commit/5b6b5e41fc282b0b09e5d2a5556f0a6706b4e3b1))
+- *(deps-dev)* Bump the python-dependencies group with 2 updates ([468e499](https://github.com/geozeke/vbart/commit/468e499a393b1c88e7d4cbb8648ff9a0130af24b))
+
 ## [0.4.6] - 2026-11-13
 
 [Compare with 0.4.5](https://github.com/geozeke/vbart/compare/v0.4.5...v0.4.6)
